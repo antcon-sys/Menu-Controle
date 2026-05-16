@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    /*background-color: transparent;
+    overflow: hidden;*/
+    background-color: #43434b;
+}
+
+.principal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    gap: 15px;
+    padding: 20px;
+    border-radius: 8px;
+    width: 90%;
+    margin: 20px auto;
+}
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+hr {
+    margin: 0 auto;
+    width: 95%;
+    border: 2px solid #ccc;
+    margin-bottom: 20px;
+}
+
+.buttons-control {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.buttons-control button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    background-color: #E65100;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 25px;
+    width: 100%;
+
+}
+
+.buttons-control button:hover {
+    opacity: 0.8;
+}
+
+.buttons-control button:active {
+    opacity: 0.5;
+}
+
+.janelas-menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 95%;
+    margin: 0 auto;
+}
+
+/*.janelas-overlays {
+   width: 100%;
+    height: 100%;
+    display: none;
+    /* Começa escondido, o JS vai mudar para 'block' */
+
+
+/*.janelas-overlays iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}*/
+
+.janelas-overlays {
+display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    margin: 0 auto;
+}
+
+@media screen and (max-width: 1075px) {
+    h1 {
+        font-size: 32px;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+
+    .buttons-control {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .buttons-control button {
+        width: 90%;
+        font-size: 20px;
+        margin: 5px auto;
+    }
+}
